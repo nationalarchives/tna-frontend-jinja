@@ -120,6 +120,11 @@ def index_grid():
     return render_component("widgets/index-grid.html")
 
 
+@bp.route("/notification-banner")
+def notification_banner():
+    return render_component("widgets/notification-banner.html")
+
+
 @bp.route("/pagination")
 def pagination():
     return render_component("widgets/pagination.html")
