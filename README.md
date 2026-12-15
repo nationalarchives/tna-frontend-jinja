@@ -149,6 +149,7 @@ Ensure you install the correct version of TNA Frontend for the version of the te
 
 | TNA Frontend Jinja | Compatible TNA Frontend version(s) |
 | ------------------ | ---------------------------------- |
+| `1.9.x`            | `1.9.x`                            |
 | `1.8.x`            | `1.8.x`                            |
 | `1.7.x`            | `1.7.x`                            |
 | `1.6.x`            | `1.6.1`, `1.6.2`, `1.6.3`          |
